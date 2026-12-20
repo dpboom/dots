@@ -9,50 +9,57 @@
 	//	"height": 15,
 	//	"width": 10
   },
+  "display": {
+	"separator": "",
+	"key": {
+		"width": 12
+	}
+},
   "modules": [
 {
 	"type": "os",
-	"key": "",
+	"key": "  os",
 	"format": "{pretty-name}",
 	"keyColor": "#ffffff"
 },
 {
     "type": "shell",
-    "key": "",
+    "key": "  Shell",
     "keyColor": "#ffffff",
     "format": "{pretty-name}"
 },
 {
     "type": "wm",
-    "key": "󱂬",
+    "key": "󱂬  wm",
     "keyColor": "#ffffff",
     "format": "{pretty-name}"
 },
 {
     "type": "terminal",
-    "key": "",
+    "key": "  term",
     "keyColor": "#ffffff",
     "format": "{pretty-name}"
 },
 {
     "type": "cpu",
     "keyColor": "#ffffff",
-    "key": "󰍛"
+    "key": "󰍛  cpu"
 },
 {
 	"type": "gpu",
 	"keyColor": "#ffffff",
-	"key": ""
+	"key": "  gpu",
+	"format": "{vendor} {name}"
 },
     {
     "type": "memory",
     "keyColor": "#ffffff",
-    "key": ""
+    "key": "  mem"
     },
-"break",
-{
-"type": "colors",
-"symbol": "circle"
-}
+    "break",
+          {
+            "type": "colors",
+            "symbol": "circle"
+        }
 ]
 }
