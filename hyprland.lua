@@ -87,10 +87,12 @@ hl.config({ -- gaps between windows/screen borders
 
     blur             = { -- blur
       enabled  = true, --set to false for no blur
-      size     = 6,
-      passes   = 2,
-      vibrancy = 0.2,
-    },
+        new_optimizations = true,
+        brightness = 1.18,
+        size     = 10,
+      passes   = 4,
+        contrast = 1.15,
+      },
   },
 
   animations = {
