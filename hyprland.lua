@@ -120,12 +120,12 @@ hl.config({ -- gaps between windows/screen borders
 
 -- leaf means option -- styles: slide=slide from/to left/right,popin=starts growing from preferred size to 100%
 
-hl.curve("slowovershoot", { type = "bezier", points = { { 0.4, 0.7},{ 0.1, 1.1 } } })
-hl.curve("overshoot", { type= bezier", points = { { 0.3 , 1.2},{0.6 , 1} } })
+hl.curve("slowovershoot", { type = "bezier", points = { { 0.05, 0.9 },{ 0.05 , 1.1 } } })
+hl.curve("overshoot", { type= bezier", points = { { 0.3 , 1.2 },{ 0.6 , 1 } } })
 hl.curve("smooth", { type = "bezier", points = { { 0.6, 0.7 },{ 0.35, 1 } } })
 hl.curve("default", { type = "bezier", points = { { 0, 0 },{ 1, 1 } } })
-hl.curve("slowstart", { type = "bezier", points = { { 0.75, 0.25},{0.6, 0} } })
-hl.curve("slowend", { type = "bezier", points = { { 0, 0.4},{0, 1} } })
+hl.curve("slowstart", { type = "bezier", points = { { 0.75, 0.25},{ 0.6, 0} } })
+hl.curve("slowend", { type = "bezier", points = { { 0, 0.4 },{ 0, 1} } })
 
 -- springs
 hl.curve("ver", { type = "spring", mass = 1.1, stiffness = 80, damping = 17 })
